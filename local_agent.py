@@ -1,4 +1,4 @@
-import ollama
+import ollama # type: ignore
 
 print("🤖 Local Agent is starting up...")
 
